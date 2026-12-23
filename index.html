@@ -399,9 +399,8 @@
   table.bom .bom-spec strong{color:var(--text)}
   table.bom .bom-ev{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent-text);line-height:1.7;white-space:nowrap}
 
-  .creds{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line-strong);margin-top:56px;background:var(--panel);transition:background .45s var(--ease)}
+  .creds{display:grid;grid-template-columns:1fr;gap:0;border:1px solid var(--line-strong);margin-top:56px;background:var(--panel);transition:background .45s var(--ease)}
   .cred-col{padding:30px 32px 14px}
-  .cred-col:first-child{border-right:1px solid var(--line-strong)}
   .cred-col h3{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin-bottom:8px}
   .cred-item{padding:15px 0;border-bottom:1px solid var(--line)}
   .cred-item:last-child{border-bottom:none}
@@ -477,7 +476,6 @@
     .log-row{grid-template-columns:1fr;gap:14px;padding:28px 2px 28px 26px}
     .panel-meta{grid-template-columns:1fr;gap:16px}
     .creds{grid-template-columns:1fr}
-    .cred-col:first-child{border-right:none;border-bottom:1px solid var(--line-strong)}
     .c-tl,.c-tr,.c-bl,.c-br{display:none}
     .panel-hint{display:none}
     .to-top-fab{right:16px;bottom:16px;width:48px;height:48px}
@@ -882,17 +880,6 @@
       </div>
 
       <div class="creds">
-        <div class="cred-col reveal">
-          <h3>Education</h3>
-          <div class="cred-item">
-            <p class="cr-name">Sarjana Informatika — Sekolah Tinggi Teknologi Pratama Adi</p>
-            <p class="cr-meta">JUL 2019 — JUL 2023</p>
-          </div>
-          <div class="cred-item">
-            <p class="cr-name">Jaringan Sistem Komputer dan Telekomunikasi — SMK Plus Pratama Adi</p>
-            <p class="cr-meta">JUL 2016 — JUL 2019</p>
-          </div>
-        </div>
         <div class="cred-col reveal reveal-d1">
           <h3>Certifications</h3>
           <div class="cred-item">
@@ -1191,10 +1178,10 @@
       'Penyampaian kurikulum: <strong>dasar-dasar C++</strong>, <strong>Java OOP</strong>, dan <strong>Java + MySQL</strong> — sampai aplikasi CRUD yang utuh.'
     ], true);
     setTexts(document.querySelectorAll('.cred-col h3'),
-      ['Education', 'Certifications'], ['Pendidikan', 'Sertifikasi'], false);
+      ['Certifications'], ['Sertifikasi'], false);
     var credMetas = document.querySelectorAll('.cred-item .cr-meta');
-    if (credMetas[3]) credMetas[3].textContent = currentLang === 'id' ? 'SISTEM & LAYANAN INFRASTRUKTUR TI' : 'IT INFRASTRUCTURE SYSTEMS & SERVICES';
-    if (credMetas[4]) credMetas[4].textContent = currentLang === 'id' ? 'KEAMANAN TI — PERTAHANAN TERHADAP KEJAHATAN DIGITAL' : 'IT SECURITY — DEFENSE AGAINST DIGITAL CRIME';
+    if (credMetas[1]) credMetas[1].textContent = currentLang === 'id' ? 'SISTEM & LAYANAN INFRASTRUKTUR TI' : 'IT INFRASTRUCTURE SYSTEMS & SERVICES';
+    if (credMetas[2]) credMetas[2].textContent = currentLang === 'id' ? 'KEAMANAN TI — PERTAHANAN TERHADAP KEJAHATAN DIGITAL' : 'IT SECURITY — DEFENSE AGAINST DIGITAL CRIME';
     var copyBtnEl = document.querySelector('[data-copy]');
     if (copyBtnEl && !copyBtnEl.classList.contains('copied')) copyBtnEl.textContent = currentLang === 'id' ? 'Salin email' : 'Copy email';
     var langBtnEl = document.getElementById('langToggle');
